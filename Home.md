@@ -4,6 +4,8 @@
 
 ## heroku 設定
 
+毎時7,8分頃に更新されるので、10分頃にschedulerを実行させると吉
+
 ```shell
 % heroku create
 % heroku addons:add scheduler:standard
