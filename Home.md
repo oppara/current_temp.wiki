@@ -25,6 +25,9 @@
 % heroku config:set MAILGUN_FROM_ADDRESS=from@example.com
 % heroku config:set MAILGUN_TO_ADDRESS=to@example.com
 
+# 環境変数一覧
+% heroku config
+
 # デプロイ
 % git push heroku master
 
